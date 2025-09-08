@@ -1,0 +1,260 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.navit{
+    display: flex;
+    justify-content: space-between;
+   float: right;
+   margin-left: 700px;
+}
+.nav-item{
+    margin-left: 100px;
+}
+.navbar1{
+    height: 100px;
+    padding: 25px;
+}
+#dog{
+ width: 35rem;
+ padding: 20px;
+ background-color: #74e1bc;
+}
+#dogs{
+   background-color: #74e1bc;
+   padding: 20px;   
+}
+#navbars2{
+    padding-left: 100px;
+    background-color: #1fdecb;
+   
+}
+.navigate{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+#peroffer{
+    margin-left: 50px;
+}
+#off{
+    border: none;
+}
+.classify a{
+    color: black;
+    padding: 50px;
+}
+.classify img{
+   width: 100%;
+   height: 160px;
+   border-radius: 50%;
+   border: 5px solid black;
+  
+}
+#classs{
+    border: none;
+}
+.classify{
+    margin: 100px;
+    margin-top: 0;
+    font-weight: 900;
+}
+.complete h5{
+    text-align: center;
+    background-color: #18186afe;
+    border-radius: 50%;
+    padding: 30px;
+    color: white;
+    font-weight: 900;
+}
+.complete .card{
+    border: none;
+}
+.navbars3{
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    font-weight: 900;
+}
+.centi{
+    text-align: center;
+    font-weight: 700;
+}
+#twenty{
+    background-color: red;
+}
+.selling{
+    text-align: center;
+    font-weight: 800;
+    line-height: 40px;
+}
+.selling img{
+    width: 50%;
+    height: 150px;
+    margin: 60px;
+    margin-left: 140px;
+    border: 4px solid black;
+    border-radius: 20px;
+}
+.selling .card{
+    border: 4px solid black;
+    border-radius: 30px;
+}
+#new1{
+    background-color: blue;
+}
+#new2{
+    background-color: aqua;
+}
+#new3{
+    background: linear-gradient(to right,blue,#cd1ec4,yellow,blue,red,aqua);
+    font-weight: 900;
+    line-height: 40px;
+    color: black;
+}
+#new3 h1{
+    margin: 30px;
+    margin-top: 60px;
+}
+.new{
+    background: linear-gradient(to right,blue,aqua);
+}
+#do1{
+    color: red;
+}
+.family{
+    text-align: center;
+    font-weight: 900;
+    line-height: 40px;
+    background-color: aqua;
+}
+.family .card{
+    height: 650px;
+    margin: 60px;
+    background-color: white;
+    border: none;
+    padding: 10px;
+    box-shadow: 3px 3px 3px white;
+}
+.family img{
+    height: 400px;
+    margin: 40px;
+    width: 70%;
+    margin-left: 60px;
+}
+  
+#dogcheck{
+margin-left: 450px;
+font-weight: 900;
+color: red;
+zoom: 1.5;
+width: 15%;
+border-radius: 10px;
+}
+#dogcheck #exampleCheck1{
+border: 3px solid black;
+background-color: red;
+}
+.reviewus{
+    margin-left: 200px;
+    margin-right: 400px;
+    font-weight: 900;
+    line-height: 40px;
+}
+#uson{
+    border-radius: 10px;
+    background-color: #34d1b2;
+    color: white;
+    padding: 10px;
+}
+.salima img{
+    height: 200px;
+  
+}
+.salima{
+    text-align: center;
+    padding: 20px;
+    font-weight: 900;
+}
+.salima .card{
+    border: none;
+}
+.salima .card-footer{
+    border: none;
+    font-weight: 900;
+}
+.healthtip .float-sm-start{
+    margin-left: 100px;
+    width: 40%;
+    font-weight: 900;
+    text-align: center;
+}
+.healthtip .float-sm-end{
+    margin-right: 100px;
+    width: 40%;
+    font-weight: 900;
+    text-align: center;
+   }
+.healthtip .float-sm-start img{
+   height: 400px;
+}
+.healthtip .float-sm-end img{
+    height: 400px;
+}
+.healthtip .card{
+    border: none;
+}
+.healthtip h5{
+    padding: 30px;
+    font-weight: bolder;
+    color: black;
+}
+.exploreour .float-sm-start{
+    margin-left: 100px;
+    width: 40%;
+    border: 2px solid #1798dd;
+    padding: 30px;
+    border-radius: 20px;
+    font-weight: 900;
+    
+} 
+#bento{
+    border: none;
+}
+.exploreour .float-sm-end{
+    margin-right: 100px;
+    width: 40%;
+    border: 2px solid #1798dd;
+    padding: 30px;
+    border-radius: 20px;
+    font-weight: 900;
+    } 
+    .exploreour img{
+        margin: 30px;
+    }
+    .exploreour p{
+        margin-left: 50px;
+        line-height: 40px;
+    }
+    .exploreour a{
+        font-weight: bolder;
+    }
+    .footer{
+        clear: both;
+        margin-top: 100px;
+        background-color: #0ebba9df;
+       
+    }
+    #foot{
+        background-color: #0ebba9df;
+        border: none;
+         padding: 30px;
+    }
+    #foot1 ul li{
+        border: none;
+         background-color: #0ebba9df;
+        color: white;
+        text-align: justify;
+    }
+   
